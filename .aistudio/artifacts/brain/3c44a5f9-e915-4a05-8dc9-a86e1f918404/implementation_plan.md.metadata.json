@@ -1,0 +1,6 @@
+{
+  "summary":  "Architectural and visual plan to rebuild Projects 03–06 with real-time interactive monochrome Three.js 3D worlds, remove static AI-generated thumbnails for Projects 03–06, add tabbed Warehouse/Customer 3D views for E-Commerce Analytics, and support optional CSV uploads alongside pre-loaded datasets.",
+  "updatedAt":  "2026-11-30T10:44:00.867933502Z",
+  "requestFeedback":  true,
+  "userFacing":  true
+}
